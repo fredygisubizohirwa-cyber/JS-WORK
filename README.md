@@ -1,0 +1,2 @@
+name:GISUBIZO HIRWA FREDY
+Class:L3 SOD A
